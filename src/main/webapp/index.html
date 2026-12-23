@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="ISO-8859-1">
+    <title>EmpDetails</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #9face6);
+        }
+
+        .main-box {
+            width: 450px;
+            padding: 45px 35px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.88);
+            border-radius: 20px;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            animation: fadeIn 0.7s ease;
+        }
+
+        h2 {
+            color: #4a4e69;
+            font-size: 28px;
+            margin-bottom: 35px;
+            padding-bottom: 18px;
+            border-bottom: 2px solid #9face6;
+        }
+
+        .menu-link {
+            display: block;
+            text-decoration: none;
+            color: white;
+            background: linear-gradient(135deg, #6c63ff, #8e44ad);
+            padding: 16px 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            font-size: 17px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            box-shadow: 0 5px 15px rgba(108, 99, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .menu-link:hover {
+            background: linear-gradient(135deg, #8e44ad, #6c63ff);
+            transform: translateY(-4px);
+            box-shadow: 0 9px 20px rgba(108, 99, 255, 0.35);
+        }
+
+        .menu-link:active {
+            transform: scale(0.97);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .main-box {
+                width: 100%;
+                padding: 30px 20px;
+            }
+
+            h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main-box">
+        <h2>Employee Management System</h2>
+
+        <a href="emp.html" class="menu-link">Add EMP Data</a>
+
+        <a href="view" class="menu-link">View EMP Details</a>
+    </div>
+
+</body>
+</html>

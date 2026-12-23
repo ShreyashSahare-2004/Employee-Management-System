@@ -1,0 +1,13 @@
+# Compiled Java files
+*.class
+
+# Build output
+build/
+target/
+
+# Eclipse workspace settings
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
